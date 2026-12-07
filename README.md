@@ -1,6 +1,6 @@
 ### TAP Wallet browser extension (manual install)
 
-Download the latest build [from here](https://github.com/Trac-Systems/tap-wallet-extension-release/releases/latest) (current: [TAP-Wallet-1.0.53-extension.zip](https://github.com/Trac-Systems/tap-wallet-extension-release/releases/download/1.0.53/TAP-Wallet-1.0.53-extension.zip)).
+Download the latest build [from here](https://github.com/Trac-Systems/tap-wallet-extension-release/releases/latest) (current: [TAP-Wallet-1.0.54-extension.zip](https://github.com/Trac-Systems/tap-wallet-extension-release/releases/download/1.0.54/TAP-Wallet-1.0.54-extension.zip)).
 
 Once the Chrome Web Store version is live, switch to it.
 
@@ -24,10 +24,10 @@ Once the Chrome Web Store version is live, switch to it.
 
 ### Verify the download
 
-SHA-256 of `TAP-Wallet-1.0.53-extension.zip`:
+SHA-256 of `TAP-Wallet-1.0.54-extension.zip`:
 
 ```
-450f769bb1977724b0d531506dd89367bed2172f442e2a6459b29908d5bb6b83
+f219dcf33a9711a6b40382b1dbcbc6807632148dbc5467e3de394194aa66160c
 ```
 
-macOS / Linux: `shasum -a 256 TAP-Wallet-1.0.53-extension.zip` · Windows: `certutil -hashfile TAP-Wallet-1.0.53-extension.zip SHA256`
+macOS / Linux: `shasum -a 256 TAP-Wallet-1.0.54-extension.zip` · Windows: `certutil -hashfile TAP-Wallet-1.0.54-extension.zip SHA256`
